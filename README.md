@@ -1,15 +1,25 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brief-dark.webp">
+  <img src="docs/brief-light.webp" alt="Brief: a 22-minute recording, done in 19.1 seconds" width="100%">
+</picture>
+
 # Brief
 
-Convert long videos and voice recordings on Android into small, pause-trimmed audio files ready for AI transcription.
+Convert long videos and voice recordings on Android into small, pause-trimmed audio files ready for AI transcription. Measured on one Snapdragon 855 phone: a 22-minute recording finished in 19.1 seconds.
+
+<p align="center">
+  <img src="docs/screen-ready.webp" alt="Brief with a recording selected and ready to prepare" width="40%">
+  <img src="docs/screen-processing.webp" alt="Brief processing a recording, with progress and a cancel button" width="40%">
+</p>
+
+## Download
+
+**[Download Brief 1.0.1 APK (7.7 MB, arm64-v8a)](https://github.com/faraajs/brief/releases/download/v1.0.1/Brief-v1.0.1-arm64-v8a.apk)**
 
 [![Latest release](https://img.shields.io/github/v/release/faraajs/brief?label=Latest%20release)](https://github.com/faraajs/brief/releases/latest)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 ![Android 10+](https://img.shields.io/badge/Android-10%2B-green)
 ![ABI: arm64-v8a](https://img.shields.io/badge/ABI-arm64--v8a-blue)
-
-## Download
-
-**[Download Brief 1.0.1 APK (7.7 MB, arm64-v8a)](https://github.com/faraajs/brief/releases/download/v1.0.1/Brief-v1.0.1-arm64-v8a.apk)**
 
 Requires Android 10 or newer and a 64-bit `arm64-v8a` device. Download the `.apk` file from the release assets, not GitHub's source code archives.
 
